@@ -1,6 +1,7 @@
 Welcome to the iOS-SDK wiki!
 
 **Table of Contents**
+
 	1.	Integrating tapCLIQ SDK
 	2.	Setting up Ad View
 	3.	Handle Device Rotations
